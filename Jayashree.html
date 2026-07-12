@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Surprise ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+
+body{
+
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffdde1);
+color:white;
+
+}
+
+
+/* LOGIN */
+
+#loginPage{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+
+.loginBox{
+
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:25px;
+width:350px;
+text-align:center;
+
+}
+
+
+.loginBox h1{
+
+font-family:"Great Vibes";
+font-size:60px;
+
+}
+
+
+input{
+
+width:100%;
+padding:15px;
+margin:10px;
+border:none;
+border-radius:25px;
+
+}
+
+
+button{
+
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:#ff3366;
+color:white;
+font-size:18px;
+cursor:pointer;
+
+}
+
+
+
+/* BIRTHDAY PAGE */
+
+#birthdayPage{
+
+display:none;
+
+}
+
+
+
+/* HERO */
+
+header{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+}
+
+
+.hero{
+
+background:rgba(255,255,255,.15);
+padding:45px;
+border-radius:25px;
+backdrop-filter:blur(12px);
+
+}
+
+
+.hero h1{
+
+font-family:"Great Vibes";
+font-size:85px;
+
+}
+
+
+.hero h2{
+
+font-size:38px;
+
+}
+
+
+.hero p{
+
+font-size:20px;
+line-height:1.8;
+
+}
+
+
+
+
+/* IMAGE GALLERY */
+
+
+.gallery{
+
+padding:70px 8%;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+
+}
+
+
+.card{
+
+background:white;
+color:#444;
+border-radius:20px;
+overflow:hidden;
+
+}
+
+
+.card img{
+
+width:100%;
+height:320px;
+object-fit:cover;
+
+}
+
+
+.card h3{
+
+padding:15px;
+color:#ff3366;
+
+}
+
+
+.card p{
+
+padding:0 15px 25px;
+
+}
+
+
+
+/* VIDEO SECTION */
+
+
+.video-section{
+
+text-align:center;
+padding:80px 20px;
+
+}
+
+
+.video-section h1{
+
+font-family:"Great Vibes";
+font-size:70px;
+
+}
+
+
+
+@media(max-width:900px){
+
+.gallery{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+@media(max-width:600px){
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- LOGIN PAGE -->
+
+
+<div id="loginPage">
+
+
+<div class="loginBox">
+
+
+<h1>Welcome ❤️</h1>
+
+
+<p>Your Surprise Awaits 🎁</p>
+
+
+<input id="username" placeholder="Username">
+
+
+<input id="password" type="password" placeholder="Password">
+
+
+<button onclick="login()">
+
+Enter ❤️
+
+</button>
+
+
+<p id="error" style="display:none;">
+Wrong Details ❌
+</p>
+
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- MAIN WEBSITE -->
+
+
+<div id="birthdayPage">
+
+
+
+<header>
+
+<div class="hero">
+
+
+<h1>Happy Birthday ❤️</h1>
+
+
+<h2>My Beautiful Princess</h2>
+
+
+<p>
+
+Happy Birthday to the most special person in my life.
+Thank you for filling my world with love, happiness and beautiful memories.
+
+I hope your day is as wonderful as you are.
+
+</p>
+
+
+<button onclick="surprise()">
+
+Click For Surprise 🎁
+
+</button>
+
+
+<h2 id="message" style="display:none;">
+
+I Love You Forever ❤️
+
+</h2>
+
+
+</div>
+
+</header>
+
+
+
+
+
+<!-- IMAGES -->
+
+
+<section class="gallery">
+
+
+<div class="card">
+
+<img src="1.jpeg" style="width:400px; height:650px;">
+
+<h3>The Beginning to wonderful journey😊</h3>
+
+<p>
+This is how everything started 🥰. I can't believe it has been more than two years, we started talking.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="2.jpeg" style="height:650px">
+
+<h3>My Happiness ❤️</h3>
+
+<p>
+Our first hangout and we order veg sandwich 🥪. I remember taking this picture because you never let me take picture of your face during. But i really love that time with you during that time itself.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="3.jpeg" style="width:500px; height:650px;">
+
+<h3>Forever Together 💕</h3>
+
+<p>
+This was our first time date. I can't forget that day because I literally had an accident but yet I came for my love. Honestly really really love you jayashree that is why I came that day. My love for you matters more than myself (because I know you are there to take care of me). By the way this is one of my favorite pictures too.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="4.jpeg" style="width:400px; height:650px;">
+
+<h3>Beautiful Memories 🌸</h3>
+
+<p>
+This is our first bike ride together ❤️. I can't believe you came out with me for the first time because you used to be scared but now madam is so brave. To be honest jayashree, you fullfill my dream that day, which is taking my girlfriend in a bike for a date. Such a lovely and thrilling experiences. Next date we went to same place and had our first kiss. Such a unforgettable moment in my life.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="5.jpeg" style="width:400px; height:650px;">
+
+<h3>My Favourite Person ❤️</h3>
+
+<p>
+Last day college and we went on a date. I remember we went to this café ordered some dessert, taking some pics, more kissing, you sitting in my lap and first time grabbed your waist (honestly I love your waist 😁). I remember your mom calling in between I was so scared too 😂😂. And at the end in the central under ground parking you gave me a hug which i cant forget in my life even tho we both were sweating but I love that feeling with you. Love you dear ❤️
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="6.jpeg" style="width:400px; height:650px;">
+
+<h3>My Forever Love 💖</h3>
+
+<p>
+This was our last date before I'm going aboard. It was on the day of my flight. Yet i came for you because I love you so much ❤️. I want you more than anything in my life dear. I really love that 3hours and it went so fast dear. Specially I love that mall time and car time. My god i really love near you babe. My mind felt so peaceful and happy when you are near me. I fucking love you so much dear ❤️. I swear to god my soul is for you in this life. My heart aching so much for you even tho I came this far. Still I want you more than anything my life. I swear to god I will come for you (marrying you) after getting a job 🥰. Because your lap is my favorite place to sleep peacefully.
+</p>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<!-- VIDEO BELOW IMAGES -->
+
+
+<section class="video-section">
+
+
+<h1>
+A Special Video For You ❤️
+</h1>
+
+
+<p style="font-size:20px;margin:20px;">
+
+I made this little surprise with love 🎥💕
+
+</p>
+
+
+
+<a href="https://drive.google.com/file/d/1pO-CAyhop7m-9bA4LCuf7bemFulRkhfE/view?usp=sharing" target="_blank">
+
+<button>
+
+Watch Your Surprise Video 🎬
+
+</button>
+
+
+</a>
+
+
+
+</section>
+
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+function login(){
+
+
+let username=document.getElementById("username").value;
+
+let password=document.getElementById("password").value;
+
+
+
+if(username=="cutiepie" && password=="mylove"){
+
+
+document.getElementById("loginPage").style.display="none";
+
+document.getElementById("birthdayPage").style.display="block";
+
+
+}
+
+else{
+
+document.getElementById("error").style.display="block";
+
+}
+
+
+}
+
+
+
+function surprise(){
+
+document.getElementById("message").style.display="block";
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
